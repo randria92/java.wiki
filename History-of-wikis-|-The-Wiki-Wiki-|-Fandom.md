@@ -1,0 +1,1 @@
+No history was imported from the UseModWiki era of Wikipedia when it migrated to the Phase II software, the predecessor to MediaWiki. Brooke Vibber later imported all existing edits from UseModWiki to the current Wikipedia database (see Wikipedia:Usemod article histories).
